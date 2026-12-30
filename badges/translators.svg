@@ -2,8 +2,8 @@
   xmlns="http://www.w3.org/2000/svg"
   xmlns:xlink="http://www.w3.org/1999/xlink"
   width="832"
-  height="1914"
-  viewBox="0 0 832 1914"
+  height="2088"
+  viewBox="0 0 832 2088"
 >
   <style>
     .contributor { cursor: pointer; }
@@ -1741,14 +1741,36 @@
     </g>
     <g class="contributor">
       <defs>
-        <clipPath id="clip-16137756">
+        <clipPath id="clip-13407028">
           <circle cx="572" cy="1618" r="32"/>
+        </clipPath>
+      </defs>
+      <a xlink:href="https://crowdin.com/profile/jvgamer123" target="_blank">
+        <title>jvgamer123</title>
+        <image 
+          x="540" 
+          y="1586" 
+          width="64" 
+          height="64" 
+          xlink:href="data:image/png;base64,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"
+          clip-path="url(#clip-13407028)"
+          preserveAspectRatio="xMidYMid slice"
+        />
+        <text x="572" y="1680" class="name">jvgamer123</text>
+        <text x="572" y="1700" class="username"></text>
+        <text x="572" y="1720" class="words">10 words</text>
+      </a>
+    </g>
+    <g class="contributor">
+      <defs>
+        <clipPath id="clip-16137756">
+          <circle cx="676" cy="1618" r="32"/>
         </clipPath>
       </defs>
       <a xlink:href="https://crowdin.com/profile/Hello_I_am_a_User" target="_blank">
         <title>Hello_I_am_a_User</title>
         <image 
-          x="540" 
+          x="644" 
           y="1586" 
           width="64" 
           height="64" 
@@ -1756,21 +1778,21 @@
           clip-path="url(#clip-16137756)"
           preserveAspectRatio="xMidYMid slice"
         />
-        <text x="572" y="1680" class="name">Hello_I_am_a_User</text>
-        <text x="572" y="1700" class="username"></text>
-        <text x="572" y="1720" class="words">9 words</text>
+        <text x="676" y="1680" class="name">Hello_I_am_a_User</text>
+        <text x="676" y="1700" class="username"></text>
+        <text x="676" y="1720" class="words">9 words</text>
       </a>
     </g>
     <g class="contributor">
       <defs>
         <clipPath id="clip-14349136">
-          <circle cx="676" cy="1618" r="32"/>
+          <circle cx="780" cy="1618" r="32"/>
         </clipPath>
       </defs>
       <a xlink:href="https://crowdin.com/profile/JerryHan3" target="_blank">
         <title>JerryHan3</title>
         <image 
-          x="644" 
+          x="748" 
           y="1586" 
           width="64" 
           height="64" 
@@ -1778,43 +1800,43 @@
           clip-path="url(#clip-14349136)"
           preserveAspectRatio="xMidYMid slice"
         />
-        <text x="676" y="1680" class="name">JerryHan3</text>
-        <text x="676" y="1700" class="username"></text>
-        <text x="676" y="1720" class="words">7 words</text>
-      </a>
-    </g>
-    <g class="contributor">
-      <defs>
-        <clipPath id="clip-16638619">
-          <circle cx="780" cy="1618" r="32"/>
-        </clipPath>
-      </defs>
-      <a xlink:href="https://crowdin.com/profile/Vesekskiy" target="_blank">
-        <title>Vesekskiy</title>
-        <image 
-          x="748" 
-          y="1586" 
-          width="64" 
-          height="64" 
-          xlink:href="data:image/png;base64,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"
-          clip-path="url(#clip-16638619)"
-          preserveAspectRatio="xMidYMid slice"
-        />
-        <text x="780" y="1680" class="name">Vesekskiy</text>
+        <text x="780" y="1680" class="name">JerryHan3</text>
         <text x="780" y="1700" class="username"></text>
         <text x="780" y="1720" class="words">7 words</text>
       </a>
     </g>
     <g class="contributor">
       <defs>
-        <clipPath id="clip-13536637">
+        <clipPath id="clip-16638619">
           <circle cx="52" cy="1792" r="32"/>
+        </clipPath>
+      </defs>
+      <a xlink:href="https://crowdin.com/profile/Vesekskiy" target="_blank">
+        <title>Vesekskiy</title>
+        <image 
+          x="20" 
+          y="1760" 
+          width="64" 
+          height="64" 
+          xlink:href="data:image/png;base64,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"
+          clip-path="url(#clip-16638619)"
+          preserveAspectRatio="xMidYMid slice"
+        />
+        <text x="52" y="1854" class="name">Vesekskiy</text>
+        <text x="52" y="1874" class="username"></text>
+        <text x="52" y="1894" class="words">7 words</text>
+      </a>
+    </g>
+    <g class="contributor">
+      <defs>
+        <clipPath id="clip-13536637">
+          <circle cx="156" cy="1792" r="32"/>
         </clipPath>
       </defs>
       <a xlink:href="https://crowdin.com/profile/lakejason0" target="_blank">
         <title>lakejason0</title>
         <image 
-          x="20" 
+          x="124" 
           y="1760" 
           width="64" 
           height="64" 
@@ -1822,21 +1844,21 @@
           clip-path="url(#clip-13536637)"
           preserveAspectRatio="xMidYMid slice"
         />
-        <text x="52" y="1854" class="name">lakejason0</text>
-        <text x="52" y="1874" class="username"></text>
-        <text x="52" y="1894" class="words">5 words</text>
+        <text x="156" y="1854" class="name">lakejason0</text>
+        <text x="156" y="1874" class="username"></text>
+        <text x="156" y="1894" class="words">5 words</text>
       </a>
     </g>
     <g class="contributor">
       <defs>
         <clipPath id="clip-17018832">
-          <circle cx="156" cy="1792" r="32"/>
+          <circle cx="260" cy="1792" r="32"/>
         </clipPath>
       </defs>
       <a xlink:href="https://crowdin.com/profile/panjinxi" target="_blank">
         <title>panjinxi</title>
         <image 
-          x="124" 
+          x="228" 
           y="1760" 
           width="64" 
           height="64" 
@@ -1844,21 +1866,21 @@
           clip-path="url(#clip-17018832)"
           preserveAspectRatio="xMidYMid slice"
         />
-        <text x="156" y="1854" class="name">panjinxi</text>
-        <text x="156" y="1874" class="username"></text>
-        <text x="156" y="1894" class="words">4 words</text>
+        <text x="260" y="1854" class="name">panjinxi</text>
+        <text x="260" y="1874" class="username"></text>
+        <text x="260" y="1894" class="words">4 words</text>
       </a>
     </g>
     <g class="contributor">
       <defs>
         <clipPath id="clip-16609301">
-          <circle cx="260" cy="1792" r="32"/>
+          <circle cx="364" cy="1792" r="32"/>
         </clipPath>
       </defs>
       <a xlink:href="https://crowdin.com/profile/Villager-bloc-h" target="_blank">
         <title>Villager-bloc-h</title>
         <image 
-          x="228" 
+          x="332" 
           y="1760" 
           width="64" 
           height="64" 
@@ -1866,21 +1888,21 @@
           clip-path="url(#clip-16609301)"
           preserveAspectRatio="xMidYMid slice"
         />
-        <text x="260" y="1854" class="name">Villager-bloc-h</text>
-        <text x="260" y="1874" class="username"></text>
-        <text x="260" y="1894" class="words">3 words</text>
+        <text x="364" y="1854" class="name">Villager-bloc-h</text>
+        <text x="364" y="1874" class="username"></text>
+        <text x="364" y="1894" class="words">3 words</text>
       </a>
     </g>
     <g class="contributor">
       <defs>
         <clipPath id="clip-17604112">
-          <circle cx="364" cy="1792" r="32"/>
+          <circle cx="468" cy="1792" r="32"/>
         </clipPath>
       </defs>
       <a xlink:href="https://crowdin.com/profile/mdhoyt" target="_blank">
         <title>mdhoyt</title>
         <image 
-          x="332" 
+          x="436" 
           y="1760" 
           width="64" 
           height="64" 
@@ -1888,21 +1910,21 @@
           clip-path="url(#clip-17604112)"
           preserveAspectRatio="xMidYMid slice"
         />
-        <text x="364" y="1854" class="name">mdhoyt</text>
-        <text x="364" y="1874" class="username"></text>
-        <text x="364" y="1894" class="words">3 words</text>
+        <text x="468" y="1854" class="name">mdhoyt</text>
+        <text x="468" y="1874" class="username"></text>
+        <text x="468" y="1894" class="words">3 words</text>
       </a>
     </g>
     <g class="contributor">
       <defs>
         <clipPath id="clip-15068691">
-          <circle cx="468" cy="1792" r="32"/>
+          <circle cx="572" cy="1792" r="32"/>
         </clipPath>
       </defs>
       <a xlink:href="https://crowdin.com/profile/Tetzaton" target="_blank">
         <title>Tetzaton</title>
         <image 
-          x="436" 
+          x="540" 
           y="1760" 
           width="64" 
           height="64" 
@@ -1910,21 +1932,21 @@
           clip-path="url(#clip-15068691)"
           preserveAspectRatio="xMidYMid slice"
         />
-        <text x="468" y="1854" class="name">Tetzaton</text>
-        <text x="468" y="1874" class="username"></text>
-        <text x="468" y="1894" class="words">2 words</text>
+        <text x="572" y="1854" class="name">Tetzaton</text>
+        <text x="572" y="1874" class="username"></text>
+        <text x="572" y="1894" class="words">2 words</text>
       </a>
     </g>
     <g class="contributor">
       <defs>
         <clipPath id="clip-17371328">
-          <circle cx="572" cy="1792" r="32"/>
+          <circle cx="676" cy="1792" r="32"/>
         </clipPath>
       </defs>
       <a xlink:href="https://crowdin.com/profile/Pitozavr" target="_blank">
         <title>Pitozavr</title>
         <image 
-          x="540" 
+          x="644" 
           y="1760" 
           width="64" 
           height="64" 
@@ -1932,21 +1954,21 @@
           clip-path="url(#clip-17371328)"
           preserveAspectRatio="xMidYMid slice"
         />
-        <text x="572" y="1854" class="name">Pitozavr</text>
-        <text x="572" y="1874" class="username"></text>
-        <text x="572" y="1894" class="words">2 words</text>
+        <text x="676" y="1854" class="name">Pitozavr</text>
+        <text x="676" y="1874" class="username"></text>
+        <text x="676" y="1894" class="words">2 words</text>
       </a>
     </g>
     <g class="contributor">
       <defs>
         <clipPath id="clip-17734135">
-          <circle cx="676" cy="1792" r="32"/>
+          <circle cx="780" cy="1792" r="32"/>
         </clipPath>
       </defs>
       <a xlink:href="https://crowdin.com/profile/IAmREGE" target="_blank">
         <title>Rhenium Germanide (IAmREGE)</title>
         <image 
-          x="644" 
+          x="748" 
           y="1760" 
           width="64" 
           height="64" 
@@ -1954,31 +1976,31 @@
           clip-path="url(#clip-17734135)"
           preserveAspectRatio="xMidYMid slice"
         />
-        <text x="676" y="1854" class="name">Rhenium Germanide</text>
-        <text x="676" y="1874" class="username">(IAmREGE)</text>
-        <text x="676" y="1894" class="words">2 words</text>
+        <text x="780" y="1854" class="name">Rhenium Germanide</text>
+        <text x="780" y="1874" class="username">(IAmREGE)</text>
+        <text x="780" y="1894" class="words">2 words</text>
       </a>
     </g>
     <g class="contributor">
       <defs>
         <clipPath id="clip-16290122">
-          <circle cx="780" cy="1792" r="32"/>
+          <circle cx="52" cy="1966" r="32"/>
         </clipPath>
       </defs>
       <a xlink:href="https://crowdin.com/profile/paran_yeonpil" target="_blank">
         <title>BluPen 블루펜 (paran_yeonpil)</title>
         <image 
-          x="748" 
-          y="1760" 
+          x="20" 
+          y="1934" 
           width="64" 
           height="64" 
           xlink:href="data:image/jpeg;base64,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"
           clip-path="url(#clip-16290122)"
           preserveAspectRatio="xMidYMid slice"
         />
-        <text x="780" y="1854" class="name">BluPen 블루펜</text>
-        <text x="780" y="1874" class="username">(paran_yeonpil)</text>
-        <text x="780" y="1894" class="words">1 words</text>
+        <text x="52" y="2028" class="name">BluPen 블루펜</text>
+        <text x="52" y="2048" class="username">(paran_yeonpil)</text>
+        <text x="52" y="2068" class="words">1 words</text>
       </a>
     </g>
 </svg>
